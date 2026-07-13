@@ -1,0 +1,59 @@
+{
+  "project_name": "RobloxForgeAI",
+  "ai": {
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "default_model": "qwen2.5-coder:7b",
+    "timeout_seconds": 600,
+    "temperature": 0.25,
+    "enabled": true,
+    "stream": true
+  },
+  "model_routes": {
+    "director": "gpt-oss:20b",
+    "lua": "qwen2.5-coder:7b",
+    "bug": "qwen2.5-coder:7b",
+    "ui": "llama3.1:8b",
+    "balance": "gpt-oss:20b",
+    "content": "llama3.1:8b",
+    "fallback": "qwen2.5-coder:7b",
+    "producer": "llama3.1:8b",
+    "architect": "gpt-oss:20b",
+    "gameplay": "qwen2.5-coder:7b",
+    "backend": "qwen2.5-coder:7b",
+    "world": "llama3.1:8b",
+    "qa": "qwen2.5-coder:7b",
+    "security": "qwen2.5-coder:7b",
+    "optimizer": "qwen2.5-coder:7b",
+    "monetization": "llama3.1:8b",
+    "publisher": "llama3.1:8b",
+    "doc": "llama3.1:8b"
+  },
+  "factory_mode": {
+    "default_cycles": 3,
+    "sleep_seconds_between_cycles": 0,
+    "max_context_chars": 12000
+  },
+  "style": {
+    "theme": "galaxy-purple",
+    "tone": "practical, detailed, Roblox-focused"
+  },
+  "dev_team": {
+    "default_mode": "fast",
+    "team_roles": [
+      "Producer",
+      "Game Designer",
+      "Systems Architect",
+      "World Builder",
+      "Gameplay Engineer",
+      "Backend/Data Engineer",
+      "UI/UX Engineer",
+      "Economy Designer",
+      "QA Tester",
+      "Security Reviewer",
+      "Performance Optimizer",
+      "LiveOps Producer",
+      "Publisher"
+    ]
+  }
+}
